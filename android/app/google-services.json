@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "300730306140",
+    "project_id": "duel-puzzle",
+    "storage_bucket": "duel-puzzle.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:300730306140:android:81632585cf55e8ab3da099",
+        "android_client_info": {
+          "package_name": "com.example.duel_puzzle"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzXKIwrV6efAdvv4eDQWBq_mstMdvrK-U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
